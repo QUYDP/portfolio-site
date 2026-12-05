@@ -1,8 +1,8 @@
 const text = {
-  empty: "Try the sample or choose two files to compare.",
-  missingFiles: "Choose both the approved file and the file to review.",
+  empty: "Open the actual comparison or choose two files.",
+  missingFiles: "Choose both the previous CSV and the new CSV.",
   loading: "Reading and comparing the two files.",
-  sample: "The sample compares totals from the sales ledger with a test file that omits one row. Amounts are in USD.",
+  sample: "Comparing three actual product aggregates from two warehouse snapshots. Amounts are in USD.",
   tooLarge: "The file exceeds the 5 MiB limit.",
   encoding: "Save the file as a UTF-8 CSV.",
   unreadable: "The file could not be read. Check that it is a CSV.",
@@ -33,12 +33,12 @@ const lineStatuses = {
 };
 
 const sourceLabels = {
-  approved: "Approved CSV",
-  candidate: "CSV to review"
+  approved: "Previous CSV",
+  candidate: "New CSV"
 };
 
-const approvedSample = "period,line_id,amount,item,quantity\n2026-11,P01,13932.51,Beef marrow bones,6114.390\n2026-11,P02,10041.43,Beef rib bones,6145.500\n2026-11,P03,49635.77,Beef leg meat,5498.100\n";
-const candidateSample = "period,line_id,amount,item,quantity\n2026-11,P01,13932.51,Beef marrow bones,6114.390\n2026-11,P03,49635.77,Beef leg meat,5498.100\n";
+const approvedSample = "period,line_id,amount,item,quantity\n2026-11,P01,13964.28,Beef marrow bones,6126.510\n2026-11,P02,12082.30,Beef rib bones,7964.500\n2026-11,P03,49687.41,Beef leg meat,5503.560\n";
+const candidateSample = "period,line_id,amount,item,quantity\n2026-11,P01,13964.28,Beef marrow bones,6126.510\n2026-11,P02,12082.30,Beef rib bones,7964.500\n2026-11,P03,49687.41,Beef leg meat,5503.560\n";
 const maxBytes = 5 * 1024 * 1024;
 const maxRows = 50000;
 const maxPeriodsShown = 120;

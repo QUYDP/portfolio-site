@@ -3,288 +3,307 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Quý&#39;s commercial data and revenue operations portfolio. Case studies in sales data engineering, rebate negotiation, reconciliation, and trade promotion analysis.">
-  <title>Quý | Commercial Data &amp; Revenue Operations</title>
+  <meta name="description" content="An anonymized account of commercial decisions across major retailers, from the 2025 close through the 2026 operating review and 2027 planning.">
+  <title>Quý | A year of commercial decisions, backed by data</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="print.css" media="print">
   <script defer src="demo.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to the portfolio</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="identity" href="#main"><span class="monogram" aria-hidden="true">Q</span><span>Quý<span class="identity-field">Commercial data &amp; RevOps</span></span></a>
-      <nav aria-label="Portfolio"><a href="#annual">The retailer year</a><a href="#work">Evidence</a><a href="#demonstration">CSV comparison</a></nav>
+      <a class="identity" href="#main"><span class="monogram" aria-hidden="true">Q</span><span>Quý<span class="identity-field">Commercial Data &amp; Revenue Operations</span></span></a>
+      <nav aria-label="Portfolio navigation"><a href="#annual">The year in decisions</a><a href="#demonstration">Compare two files</a></nav>
       <a class="locale-switch" href="vi/index.html" hreflang="vi" lang="vi" aria-label="Read the portfolio in Vietnamese">Tiếng Việt</a>
     </div>
   </header>
   <main id="main">
-    <section class="intro wrap" aria-labelledby="headline">
-      <div class="intro-copy">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div>
         <p class="label">Commercial data and revenue operations portfolio</p>
-        <h1 id="headline">From reconciling trade terms to improving the next account plan</h1>
-        <p class="lead">I reconciled the 2025 rebate with a retailer by tracing sales to the right agreement. I used the corrected product-level figures to revise the next joint business plan before presenting it to the retailer. This portfolio shows how I connect commercial decisions to data that Finance and Sales can verify.</p>
-        <div class="actions"><a class="button" href="#annual">Follow the retailer year</a><a class="secondary" href="#work">Inspect the evidence</a></div>
+        <h1 id="headline">A year of commercial decisions, backed by data</h1>
+        <p class="lead">I reconciled a retailer’s 2025 rebate, used corrected product performance to revise the next joint plan, and saw a supermarket chain accept three quoted prices in 2026. Here is how I used contracts, orders and sales data to negotiate terms, set a purchasing baseline and decide what to carry into 2027.</p>
       </div>
-      <div class="pipeline" aria-label="The path from source data to commercial action">
-        <p class="label">One workflow across four stages</p>
-        <ol>
-          <li><span class="node" aria-hidden="true"></span><div><strong>Capture</strong><span>Sales ledger, purchase orders, receipts and terms</span></div></li>
-          <li><span class="node" aria-hidden="true"></span><div><strong>Validate and publish</strong><span>Source checks, reconciled totals and a versioned release</span></div></li>
-          <li><span class="node" aria-hidden="true"></span><div><strong>Analyze</strong><span>Eligible sales, price variance and comparable periods</span></div></li>
-          <li><span class="node" aria-hidden="true"></span><div><strong>Advise</strong><span>A recommendation, an owner and the evidence needed</span></div></li>
-        </ol>
+      <aside class="cover-note" aria-label="The operating cycle">
+        <h2>The operating cycle</h2>
+        <p>From the 2025 close through the December 5, 2026 review. The retailers are anonymized. Commercial actions, measured changes and outstanding decisions are identified where they occur.</p>
+      </aside>
+      <div class="cover-results" aria-label="Selected results">
+        <a href="#rebate"><strong>2025 rebate reconciled</strong><span>Corrected product performance was used in the next joint plan.</span></a>
+<a href="#pricing"><strong>3 prices accepted</strong><span>One supermarket chain agreed to the quoted prices.</span></a>
+<a href="#terms"><strong>515 ledger lines</strong><span>Product-to-term corrections changed their reporting attribution.</span></a>
       </div>
     </section>
 
-    <div class="wrap outcome-strip" aria-label="Verified project results">
-      <a href="#story-rebate"><strong>2025 rebate reconciled</strong><span>Corrected product-level figures informed the next joint plan</span></a>
-      <a href="#listing"><strong>9 listing candidates</strong><span>Shortlisted for validation in one account review</span></a>
-      <a href="#release"><strong>24 reconciled groups</strong><span>Source-by-month controls on the published sales data</span></a>
+    <section id="annual" class="wrap year-journey" aria-labelledby="year-title">
+      <header class="section-head">
+        <h2 id="year-title">What I planned, what changed, and how I responded</h2>
+        <p>The year spans a supermarket chain, a national retailer, a minimart chain and a specialty grocer. Each chapter starts with the business decision and shows how I checked the evidence.</p>
+        <nav class="chapter-nav" aria-label="Jump to a decision">
+          <a href="#rebate">Rebate close</a>
+<a href="#pricing">Price proposal</a>
+<a href="#purchasing">Purchasing forecast</a>
+<a href="#terms">Term negotiation</a>
+<a href="#promotion">Promotion review</a>
+<a href="#receiving">Order evidence</a>
+<a href="#renewal">2027 plan</a>
+        </nav>
+      </header>
+      <article id="rebate" class="chapter" aria-labelledby="rebate-title">
+  <header>
+    <p class="label">2025 close <span aria-hidden="true">·</span> Retailer L</p>
+    <h3 id="rebate-title">Reconcile the rebate before setting the next joint plan</h3>
+  </header>
+  <div class="chapter-body chapter-body--text">
+    <div class="chapter-story">
+      <p><strong>Plan.</strong> Close the prior-year rebate with the retailer and take reliable product-level performance into the next negotiation.</p>
+      <p><strong>What happened.</strong> The two rebate calculations disagreed. Sales lines in MISA, the accounting system, assigned some products to the wrong trade terms. That distorted both the rebate calculation and the product review.</p>
+      <p><strong>Decision.</strong> I checked the contracts, delivery records and invoices, corrected the product-to-term mapping and recalculated both the rebate base and the SKU-by-account review.</p>
     </div>
 
-    <section id="decision-stories" class="decision-stories" aria-labelledby="decision-stories-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="label">Selected work</p>
-          <h2 id="decision-stories-title">Four decisions supported by evidence</h2>
-          <p>Each case connects a commercial question to a data check, an action and an outcome I could substantiate.</p>
-        </div>
-        <div class="story-grid">
-          <article id="story-rebate" class="story-card" aria-labelledby="story-rebate-title">
-            <p class="label">2025 trade rebate</p>
-            <h3 id="story-rebate-title">Resolved a rebate discrepancy before the next planning round</h3>
-            <p><strong>Issue.</strong> Our 2025 rebate figures did not match the retailer&#39;s. Some products in the accounting ledger were linked to the wrong terms.</p>
-            <p><strong>What was at stake.</strong> The error affected both the rebate calculation and the account&#39;s product performance review.</p>
-            <p><strong>What I did.</strong> I checked the contracts, delivery records and invoices, corrected the mappings in the reconciliation and used the working sheet to explain the difference.</p>
-            <p><strong>What changed.</strong> Both parties&#39; figures reconciled. I used the corrected product results to revise the next joint business plan before presenting it to the retailer.</p>
-            <dl class="story-metrics"><div><dt>retailer and supplier figures</dt><dd>Reconciled</dd></div></dl>
-            <a class="story-proof" href="#rebate-proof">See what changed before and after</a>
-          </article>
-          <article id="story-listing" class="story-card" aria-labelledby="story-listing-title">
-            <p class="label">Account assortment</p>
-            <h3 id="story-listing-title">Distinguished new listing opportunities from lapsed purchases</h3>
-            <p><strong>Issue.</strong> An item with no recent sales could be new to the account or one it had bought before.</p>
-            <p><strong>What was at stake.</strong> The account team needed to decide whether to propose a listing or find out why a previous buyer had stopped purchasing.</p>
-            <p><strong>What I did.</strong> I compared sales at similar accounts, checked purchase history and organized the candidate list by the action each item needed.</p>
-            <p><strong>What changed.</strong> The review produced a shortlist of new products for the team to validate with the retailer.</p>
-            <dl class="story-metrics">
-              <div><dt>items passed the initial screen</dt><dd>24</dd></div>
-              <div><dt>previously purchased items</dt><dd>15</dd></div>
-              <div><dt>new candidates to validate</dt><dd>9</dd></div>
-            </dl>
-            <a class="story-proof" href="#listing">See how I screened the assortment</a>
-          </article>
-          <article id="story-sampling" class="story-card" aria-labelledby="story-sampling-title">
-            <p class="label">Product sampling</p>
-            <h3 id="story-sampling-title">Revised the sampling quantity using regular sales</h3>
-            <p><strong>Issue.</strong> Two product variants shared a code. A regular price was classified as a promotional price.</p>
-            <p><strong>What was at stake.</strong> The wrong sales baseline could lead the team to prepare more stock than the event needed.</p>
-            <p><strong>What I did.</strong> I matched ledger lines to purchase orders to distinguish the variants and identify the regular price. In Excel, I estimated portions using the regular sales rate and showed the preparation loss assumption.</p>
-            <p><strong>What changed.</strong> I reduced the proposed quantity for product sampling.</p>
-            <dl class="story-metrics"><div><dt>ledger lines with purchase orders that matched the pricing rule</dt><dd>70/70</dd></div></dl>
-            <a class="story-proof" href="#intervene">See the promotion and supply decisions</a>
-          </article>
-          <article id="story-release" class="story-card" aria-labelledby="story-release-title">
-            <p class="label">Reporting controls</p>
-            <h3 id="story-release-title">Gave Finance a check before publishing updated sales</h3>
-            <p><strong>Issue.</strong> A new export can omit a reporting period or change revenue.</p>
-            <p><strong>What was at stake.</strong> If published unchecked, the change can look like a real movement in sales.</p>
-            <p><strong>What I did.</strong> I compared totals by source and month before publication. The check told Finance which differences to investigate and which numbers it could continue using.</p>
-            <p><strong>What changed.</strong> The published warehouse matched its release record. All groups checked reconciled after documented exclusions.</p>
-            <dl class="story-metrics"><div><dt>source-by-month groups reconciled</dt><dd>24</dd></div></dl>
-            <a class="story-proof" href="#release">See the checks completed before publication</a>
-          </article>
-        </div>
-      </div>
+  </div>
+  <div class="chapter-result">
+    <p><strong>Result.</strong> Both parties’ figures reconciled. I used the corrected product results to revise the next joint business plan before presenting it to the retailer.</p>
+    <p class="data-method"><strong>Evidence and tools.</strong> MISA sales ledger, contract schedules, delivery and invoice documents, and a product-by-account reconciliation. I made the agreement scope explicit before doing the calculation.</p>
+  </div>
+</article>
+
+<article id="pricing" class="chapter" aria-labelledby="pricing-title">
+  <header>
+    <p class="label">August–September 2026 <span aria-hidden="true">·</span> Supermarket chain</p>
+    <h3 id="pricing-title">Negotiate a price the business can supply</h3>
+  </header>
+  <div class="chapter-body chapter-body--text">
+    <div class="chapter-story">
+      <p><strong>Plan.</strong> Agree a price and supply basis for a line of 200 g fresh beef packs.</p>
+      <p><strong>What happened.</strong> The commercial comparison depended on the pack specification, the price basis and delivery scope. The two formats operated by the chain had different ranges and purchasing patterns.</p>
+      <p><strong>Decision.</strong> I organized the quote by product and pack, checked the commercial and supply assumptions, and used the agreed price basis, net terms and delivery scope to request a separate packaging option for another buyer.</p>
+    </div>
+
+  </div>
+  <div class="chapter-result">
+    <p><strong>Result.</strong> The chain accepted the quoted prices for three 200 g products in September. I kept the additional packaging option as a separate proposal.</p>
+    <p class="data-method"><strong>Evidence and tools.</strong> Quoted price and pack specifications, commercial correspondence and order history. I used separate account-format views to avoid treating one buyer’s range or agreement as the other’s.</p>
+  </div>
+</article>
+
+<article id="purchasing" class="chapter" aria-labelledby="purchasing-title">
+  <header>
+    <p class="label">October 2026 <span aria-hidden="true">·</span> Purchasing across accounts</p>
+    <h3 id="purchasing-title">Set the Q4 purchasing baseline against historical demand</h3>
+  </header>
+  <div class="chapter-body">
+    <div class="chapter-story">
+      <p><strong>Plan.</strong> Give Purchasing a product-level volume plan that can absorb regular customer demand and separately confirmed orders.</p>
+      <p><strong>What happened.</strong> Historical replays showed that recent-volume averages had less error than using the same weeks of the prior year. One-off orders and product changes could still distort the baseline.</p>
+      <p><strong>Decision.</strong> I used the recent-demand tests to choose a practical purchasing rule: average three months of regular volume, replace that baseline where accounts confirmed specific quantities, and show unusual demand and contingency separately.</p>
+    </div>
+    <div class="chart-stack"><figure class="bar-chart">
+    <figcaption>Recent volume produced lower forecast error</figcaption>
+    <p class="chart-baseline">Weighted absolute error. Lower is better.</p>
+    <ul class="chart-bars">
+      <li><div class="chart-value"><span>8-week average</span><strong>28.3%</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:47.167%"></span></div></li>
+      <li><div class="chart-value"><span>13-week average</span><strong>28.9%</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:48.167%"></span></div></li>
+      <li><div class="chart-value"><span>Prior year with growth adjustment</span><strong>48.7%</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:81.167%"></span></div></li>
+      <li><div class="chart-value"><span>Same weeks in prior year</span><strong>51.4%</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:85.667%"></span></div></li></ul>
+    <p class="chart-source">Historical replay across 162 products and four forecast dates. Error is absolute volume error divided by actual volume.</p>
+  </figure></div>
+  </div>
+  <div class="chapter-result">
+    <p><strong>Result.</strong> The stakeholder workbook showed the purchasing quantity by product and the assumptions behind it. Its historical Q4 2025 replay came in 5.8% below total actual volume. The purchasing decision and service outcome for Q4 2026 are still to be confirmed.</p>
+    <p class="data-method"><strong>Evidence and tools.</strong> Python and Excel for historical replays. I used the same forecast dates and conversion rules across benchmarks, and compared total error with product-level error before handing off the plan.</p>
+  </div>
+</article>
+
+<article id="terms" class="chapter" aria-labelledby="terms-title">
+  <header>
+    <p class="label">November–early December 2026 <span aria-hidden="true">·</span> Retailer L</p>
+    <h3 id="terms-title">Use assortment performance to choose a rebate counterproposal</h3>
+  </header>
+  <div class="chapter-body">
+    <div class="chapter-story">
+      <p><strong>Plan.</strong> Assess the retailer’s proposal to pool three supplier terms and decide what the Commercial team should take to the discussion.</p>
+      <p><strong>What happened.</strong> Direct retail revenue was higher on the headline view. The picture changed when I separated replaced products from new private-label volume and from the existing supplier-branded range.</p>
+      <p><strong>Decision.</strong> I modeled both rebate scopes and chose a category-based counterproposal. Related beef terms were grouped for evaluation, pork was treated separately, and food service and consignment were kept outside this rebate calculation.</p>
+    </div>
+    <div class="chart-stack"><figure class="bar-chart">
+    <figcaption>The comparison changed with the product scope</figcaption>
+    <p class="chart-baseline">Revenue index. Jan–Oct 2025 = 100 within each scope. Dashed line marks 100.</p>
+    <ul class="chart-bars">
+      <li><div class="chart-value"><span>All direct retail</span><strong>114.9</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:91.920%"></span><span class="chart-mark" style="--chart-reference:80.000%"></span></div></li>
+      <li><div class="chart-value"><span>Supplier-branded assortment</span><strong>80.9</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:64.720%"></span><span class="chart-mark" style="--chart-reference:80.000%"></span></div></li>
+      <li><div class="chart-value"><span>Comparable scope with replacement beef</span><strong>99.9</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:79.920%"></span><span class="chart-mark" style="--chart-reference:80.000%"></span></div></li></ul>
+    <p class="chart-source">Matched Jan–Oct periods on the direct-retail sales ledger, before VAT. Replacement beef is restored to the comparable scope, incremental private-label pork stays outside it.</p>
+  </figure></div>
+  </div>
+  <div class="chapter-result">
+    <p><strong>Result.</strong> The counterproposal became the internal negotiating position. A subsequent review approved 25 product-to-term corrections, which reattributed 515 ledger lines in the reporting layer. Retailer agreement to the proposal is still to be confirmed.</p>
+    <p class="data-method"><strong>Evidence and tools.</strong> DuckDB and SQL to join the ledger by account, product and approved term. Python and Excel to compare alternative scopes, trace corrections to source documents and prepare the discussion.</p>
+  </div>
+</article>
+
+<article id="promotion" class="chapter" aria-labelledby="promotion-title">
+  <header>
+    <p class="label">October–November 2026 · reviewed December 4 <span aria-hidden="true">·</span> Minimart chain</p>
+    <h3 id="promotion-title">Evaluate a deeper promotion after reimbursed claims</h3>
+  </header>
+  <div class="chapter-body">
+    <div class="chapter-story">
+      <p><strong>Plan.</strong> Decide whether to repeat a deeper event discount on two products in ordinary selling weeks.</p>
+      <p><strong>What happened.</strong> When I compared the same weekdays with eligible non-promotion periods, observed sales were above the estimated baseline in both months. Estimated incremental revenue after retailer reimbursement was lower in the deeper-discount month.</p>
+      <p><strong>Decision.</strong> I recommended using the October setting for ordinary months and reserving the deeper discount for a measured event comparison. I asked the retailer to explain changes in store participation before crediting the discount itself.</p>
+    </div>
+    <div class="chart-stack"><figure class="bar-chart">
+    <figcaption>Observed units above the estimated baseline</figcaption>
+    <p class="chart-baseline">Estimated no-promotion sales = comparison baseline.</p>
+    <ul class="chart-bars">
+      <li><div class="chart-value"><span>October</span><strong>53.4%</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:89.000%"></span></div></li>
+      <li><div class="chart-value"><span>November</span><strong>51.9%</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:86.500%"></span></div></li></ul>
+    <p class="chart-source">Two products, matched Thursday–Sunday selling blocks.</p>
+  </figure>
+<figure class="bar-chart">
+    <figcaption>Estimated incremental revenue after reimbursement</figcaption>
+    <p class="chart-baseline">October estimate = 100. Dashed line marks 100.</p>
+    <ul class="chart-bars">
+      <li><div class="chart-value"><span>October</span><strong>100</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:90.909%"></span><span class="chart-mark" style="--chart-reference:90.909%"></span></div></li>
+      <li><div class="chart-value"><span>November</span><strong>72.2</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:65.636%"></span><span class="chart-mark" style="--chart-reference:90.909%"></span></div></li></ul>
+    <p class="chart-source">Observed sell-through valued at the supplier invoice price, less retailer reimbursements and the estimated revenue without promotion.</p>
+  </figure></div>
+  </div>
+  <div class="chapter-result">
+    <p><strong>Result.</strong> The one-page decision brief and store-by-day claim reconciliation were completed. Approval, settlement and causal impact remain open.</p>
+    <p class="data-method"><strong>Evidence and tools.</strong> Python to reconcile retailer sell-through, invoice prices and reimbursed claims. Excel to separate the unit comparison from the amount retained after reimbursement.</p>
+  </div>
+</article>
+
+<article id="receiving" class="chapter" aria-labelledby="receiving-title">
+  <header>
+    <p class="label">November–early December 2026 <span aria-hidden="true">·</span> Supermarket chain</p>
+    <h3 id="receiving-title">Use order evidence to correct classifications and sampling</h3>
+  </header>
+  <div class="chapter-body">
+    <div class="chapter-story">
+      <p><strong>Plan.</strong> Understand receiving discrepancies and set the quantity to use in a weekend product tasting.</p>
+      <p><strong>What happened.</strong> The ledger code combined two product variants. A price first treated as promotional actually matched the regular price in the purchase orders. The customer’s receiving documents also gave a check on how product codes should link.</p>
+      <p><strong>Decision.</strong> I reconciled the customer’s purchase orders and receiving documents to the ledger, removed the misleading promotion period from the tasting baseline, and revised the proposed sampling quantity using regular demand and an explicit cooking-yield assumption.</p>
+    </div>
+    <div class="chart-stack"><figure class="bar-chart">
+    <figcaption>An evidence check on existing product mappings</figcaption>
+    <p class="chart-baseline">Number of mapping rows reviewed.</p>
+    <ul class="chart-bars">
+      <li><div class="chart-value"><span>Rows reviewed</span><strong>120</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:100.000%"></span></div></li>
+      <li><div class="chart-value"><span>Matched both sources</span><strong>88</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:73.333%"></span></div></li></ul>
+    <p class="chart-source">Existing mappings audited against purchase orders and the ledger. Rows outside the matched set were left for review.</p>
+  </figure></div>
+  </div>
+  <div class="chapter-result">
+    <p><strong>Result.</strong> The ordered-price rule matched all 70 linked ledger lines reviewed. The revised sampling proposal used 4 kg of raw product for two days. In the separate mapping review, I approved six mapping updates. Sampling execution is still to be confirmed.</p>
+    <p class="data-method"><strong>Evidence and tools.</strong> Python to parse purchase order and receipt files, DuckDB to join product and document references, and Excel to communicate approved changes and exceptions.</p>
+  </div>
+</article>
+
+<article id="renewal" class="chapter" aria-labelledby="renewal-title">
+  <header>
+    <p class="label">December 2026 review <span aria-hidden="true">·</span> Specialty grocer and account portfolio</p>
+    <h3 id="renewal-title">Carry product coverage and supply risk into the 2027 plan</h3>
+  </header>
+  <div class="chapter-body">
+    <div class="chapter-story">
+      <p><strong>Plan.</strong> Set a defensible 2027 starting point by account and product. Agree what to keep, grow or investigate before committing to volume.</p>
+      <p><strong>What happened.</strong> One grocer had fewer product codes with positive monthly sales by the end of the period. Across the wider book, 475 product codes were reviewed. Of these, 350 had positive sales over 12 months and 253 had positive sales over the most recent three months.</p>
+      <p><strong>Decision.</strong> I requested the affected product list and effective dates before reducing the grocer’s forecast for a possible supplier change. I also approved channel assignments and the exclusion of one-off customers from the cross-account coverage denominator.</p>
+    </div>
+    <div class="chart-stack"><figure class="bar-chart column-chart">
+    <figcaption>The grocer sold a narrower range by late 2026</figcaption>
+    <p class="chart-baseline">Product codes with positive booked sales by month.</p>
+    <ul class="chart-bars">
+      <li><div class="chart-value"><span>Jan</span><strong>40</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:88.889%"></span></div></li>
+      <li><div class="chart-value"><span>Feb</span><strong>38</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:84.444%"></span></div></li>
+      <li><div class="chart-value"><span>Mar</span><strong>36</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:80.000%"></span></div></li>
+      <li><div class="chart-value"><span>Apr</span><strong>31</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:68.889%"></span></div></li>
+      <li><div class="chart-value"><span>May</span><strong>29</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:64.444%"></span></div></li>
+      <li><div class="chart-value"><span>Jun</span><strong>31</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:68.889%"></span></div></li>
+      <li><div class="chart-value"><span>Jul</span><strong>29</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:64.444%"></span></div></li>
+      <li><div class="chart-value"><span>Aug</span><strong>28</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:62.222%"></span></div></li>
+      <li><div class="chart-value"><span>Sep</span><strong>25</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:55.556%"></span></div></li>
+      <li><div class="chart-value"><span>Oct</span><strong>25</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:55.556%"></span></div></li>
+      <li><div class="chart-value"><span>Nov</span><strong>25</strong></div>
+      <div class="chart-track" aria-hidden="true"><span class="chart-fill" style="--chart-width:55.556%"></span></div></li></ul>
+    <p class="chart-source">January–November 2026, sales ledger after recorded returns. Counts measure products with sales in each month.</p>
+  </figure></div>
+  </div>
+  <div class="chapter-result">
+    <p><strong>Result.</strong> The 2027 working plan allocated draft targets across 212 product-by-planning-segment lines. The assortment review moved to a documented, channel-specific list of items to retain or review. Full-year 2026 results and approved 2027 targets are still pending.</p>
+    <p class="data-method"><strong>Evidence and tools.</strong> Read-only SQL on the published MISA-derived warehouse and Excel for the account review and scenario model. For each proposed change I kept the observed baseline separate from the planning assumption.</p>
+  </div>
+</article>
+
     </section>
 
-    <section id="annual" class="annual-cycle" aria-labelledby="annual-title">
+    <section id="demonstration" class="demo-section" aria-labelledby="demo-title">
       <div class="wrap">
-        <div class="section-heading"><p class="label">The retailer year</p><h2 id="annual-title">What I needed to know at each decision</h2><p>This operating cycle draws on work across several major supermarket and grocery accounts. It connects recorded decisions and work products with the follow-up measures needed to close the year.</p></div>
-        <div class="cycle-grid">
-          <article class="cycle-step" id="agree-terms">
-            <p class="label">Clarify the commercial terms</p><h3>Check which sales qualify before applying the rebate rate</h3>
-            <p><strong>What I understood.</strong> Supplier codes can refer to different sales arrangements or agreements. Combining codes can change the rebate calculation even when the underlying sales are the same.</p>
-            <p><strong>Question.</strong> Which products, periods and sales arrangements qualify? If the retailer and supplier calculate different totals, can both trace their figures to the same transactions and agreements?</p>
-            <p><strong>Engineering.</strong> Record the terms, effective dates and approvals. Link each sales line to the applicable agreement and trace exceptions to delivery records and invoices.</p>
-            <p><strong>Analytics.</strong> Reconcile differences by product before using the figures to assess account performance or make recommendations for the next plan.</p>
-            <p class="cycle-proof"><strong>Outcome.</strong> Both parties&#39; 2025 rebate figures agreed after I corrected the mappings. I used the updated results to revise the next joint plan. <a href="#rebate-title">See the reconciliation</a>.</p>
-          </article>
-          <article class="cycle-step" id="capture-events">
-            <p class="label">Capture the operation</p><h3>Know what happened between the order and the invoice</h3>
-            <p><strong>What I understood.</strong> A PO records demand, a receipt records what the customer accepted and a ledger line records what was billed. They can have different dates, units and product codes.</p>
-            <p><strong>Question.</strong> Did the customer receive less than ordered, or do our sources describe the same delivery differently?</p>
-            <p><strong>Engineering.</strong> Capture PO line, receipt, item alias, quantity, unit and document date. Use Python to parse receipt exports and DuckDB to match PO and item against the ledger.</p>
-            <p><strong>Analytics.</strong> Distinguish missing reference, ambiguous item, actual shortage and a timing gap. Send each exception to the owner with the relevant document.</p>
-            <p class="cycle-proof"><strong>Verified output.</strong> A receipt staging parser and a review workbook. The workbook supports exception routing. <a href="#receipt-case">Inspect the worklist</a>.</p>
-          </article>
-          <article class="cycle-step" id="build-trust">
-            <p class="label">Build and release the data</p><h3>Give the review a total everyone can trace</h3>
-            <p><strong>What I understood.</strong> A partial export, duplicated join or missing month can look like a sales trend. A technical release decision protects the subsequent commercial one.</p>
-            <p><strong>Question.</strong> What changed from the last approved report, and can Accounting explain the change at source and period level?</p>
-            <p><strong>Engineering.</strong> Archive raw exports with content hashes. Parse and type in Python, stage and model in DuckDB and SQL, then review the candidate, manifest and checks before publication.</p>
-            <p><strong>Analytics.</strong> Reconcile the reporting total to the ledger and explain exclusions before diagnosing movements. Carry forward the previous release when a required check fails.</p>
-            <p class="cycle-proof"><strong>Verified result.</strong> The published file matched its manifest and 24 source-by-month groups reconciled after recorded exclusions. <a href="#demonstration">Test a release failure</a>.</p>
-          </article>
-          <article class="cycle-step" id="diagnose-sales">
-            <p class="label">Review and diagnose</p><h3>Separate assortment opportunity from an availability issue</h3>
-            <p><strong>What I understood.</strong> Listed, stocked and selling describe different states. A product that stops selling may have been replaced, temporarily unavailable or genuinely slow.</p>
-            <p><strong>Question.</strong> For comparable customers and products, is the movement driven by selling locations, volume per location, price or mix? What evidence would rule out a supply issue?</p>
-            <p><strong>Engineering.</strong> Join SKU and account using approved channel and item mappings. Validate compatible units, prior purchase history and comparable time windows.</p>
-            <p><strong>Analytics.</strong> Break sales into selling locations, order frequency, volume per order, price and mix. Rising order demand with a PO-to-receipt shortfall points to an availability check. Weaker sell-out on comparable in-stock days points to a demand check.</p>
-            <p class="cycle-proof"><strong>Verified output.</strong> Nine listing candidates from one account review. The result supports follow-up on listing and availability. <a href="#listing">See how the shortlist was screened</a>.</p>
-          </article>
-          <article class="cycle-step" id="intervene">
-            <p class="label">Choose an intervention</p><h3>Decide where to change the promotion or the operation</h3>
-            <p><strong>What I understood.</strong> Promotions, shortages and short shelf life can affect the same SKU. A claim explains part of a campaign&#39;s cost. Stock movement and lot dates are needed to explain physical loss.</p>
-            <p><strong>Question.</strong> Should Trade repeat the offer, adjust spend, or ask Supply Chain to fix availability or stock rotation first?</p>
-            <p><strong>Engineering.</strong> Check PO history and product variants before trusting a ledger promotion flag. Link the promotion, invoice and claim. Define lot, expiry, adjustment reason and write-off cost for physical-loss controls.</p>
-            <p><strong>Analytics.</strong> For sampling, I used the regular sales rate after the PO review corrected the price classification and applied an explicit cooking-yield assumption. After a quality rejection, I assessed alternative accounts against demand and remaining selling time.</p>
-            <p class="cycle-proof"><strong>Recorded action.</strong> Revised the proposed sampling quantity. The rejected shipment analysis identified contingency options for review. <a href="#promotion-case">Inspect the promotion comparison</a>.</p>
-          </article>
-          <article class="cycle-step" id="close-the-year">
-            <p class="label">Close the year</p><h3>Use the result to decide what to renew</h3>
-            <p><strong>What I understood.</strong> Higher revenue can coincide with weaker profit, excess trade spend or more waste. Each requires a separate tie-out, a comparable denominator and a known owner.</p>
-            <p><strong>Question.</strong> Which accounts, activities and product ranges earned renewal once we close the agreed sales, trade claims, costs and operating measures?</p>
-            <p><strong>Engineering.</strong> Put actual, plan and prior period on the same account, month and metric grain. Reconcile settled deductions, cost and adjustment records, retaining open items and cutoff differences.</p>
-            <p><strong>Analytics.</strong> Explain the variance, trace it to the commercial or operational intervention and specify what to renew, revise or stop.</p>
-            <p class="cycle-proof"><strong>Planning handoff.</strong> The work produced a SKU allocation workbook and three planning scenarios. Year-end renewal decisions need Accounting&#39;s closed revenue and costs, settled claims and verified stock adjustments. <a href="#year-end-scorecard">See the close measures</a>.</p>
-          </article>
-        </div>
-        <div class="scorecard" id="year-end-scorecard">
-          <p class="label">Year-end decision design</p><h3>Measures I would bring back to the negotiating table</h3>
-          <table class="evidence-table">
-            <thead><tr><th scope="col">Outcome</th><th scope="col">Evidence needed</th><th scope="col">Decision supported</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Revenue and coverage</th><td data-label="Evidence needed">Ledger sales versus plan, prior year and like-for-like coverage, with returns and approved deductions shown.</td><td data-label="Decision supported">Which accounts and listings should receive next year&#39;s focus?</td></tr>
-              <tr><th scope="row">Profit contribution</th><td data-label="Evidence needed">Reconciled net revenue, validated cost of sales and attributable operating costs. Tie back to Finance before calling it net profit.</td><td data-label="Decision supported">Which terms, prices or selling models should change?</td></tr>
-              <tr><th scope="row">Shrinkage and spoilage</th><td data-label="Evidence needed">Separate unexplained stock variance from recorded expiry or damage write-offs. Use a compatible quantity or cost basis and check lot and expiry evidence.</td><td data-label="Decision supported">Which SKUs, locations or stock-rotation rules should change?</td></tr>
-              <tr><th scope="row">Trade budget</th><td data-label="Evidence needed">Compare approved budget with like-for-like spend. Track commitments, accruals and settlements by claim ID so one claim is counted once.</td><td data-label="Decision supported">Which activities should be renewed and under what spend cap?</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section id="work" class="work" aria-labelledby="work-title">
-      <div class="wrap">
-        <div class="section-heading"><p class="label">Evidence behind the decisions</p><h2 id="work-title">What the work produced</h2><p>These cases explain what the work produced and how I checked it. Illustrations identify any changes made for demonstration.</p></div>
-        <article class="feature" aria-labelledby="rebate-title">
-          <div class="case-top"><p class="label">Rebate reconciliation</p><h3 id="rebate-title">Reconciled the 2025 rebate and revised the next joint plan</h3><p>Our rebate calculation and the retailer&#39;s gave different totals. Some product sales in the accounting ledger were assigned to the wrong terms. The same error made it harder to assess how individual products were performing with the account.</p></div>
-          <div class="case-investigation">
-            <div><h4>Questions that narrowed down the difference</h4><ol class="question-list"><li>Did both sides use the same rebate terms and sales scope?</li><li>Which products and transactions could I verify against delivery records and invoices?</li><li>Which product mappings in the ledger conflicted with the source records?</li><li>How did the corrected figures change the product review and the next account plan?</li></ol></div>
-            <div><h4>Data checks and business review</h4><p><strong>Data checks.</strong> I traced the disputed sales lines to contracts, delivery records and invoices. I assigned each affected product to the correct agreement in the reconciliation.</p><p><strong>Business review.</strong> I explained which transactions caused the difference and used the corrected product results to revise the joint business plan before the retailer presentation.</p><p class="practice-note"><strong>What I reuse.</strong> Document which sales qualify under each agreement and retain enough source evidence for someone else to reproduce the figures.</p></div>
-          </div>
-          <div class="evidence"><strong>Outcome</strong><p>Both parties&#39; rebate figures reconciled. The corrected product-level results informed the next joint business plan before I presented it to the retailer.</p></div>
-          <div id="rebate-proof" class="exhibit" aria-labelledby="rebate-evidence-title">
-            <p class="label">Before and after the reconciliation</p>
-            <h4 id="rebate-evidence-title">From a disputed rebate to figures used in the next account plan</h4>
-            <table class="evidence-table scope-comparison">
-              <thead><tr><th scope="col">Area</th><th scope="col">Before the reconciliation</th><th scope="col">After the reconciliation</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">2025 rebate</th><td data-label="Before the reconciliation">Our figure and the retailer&#39;s did not agree.</td><td data-label="After the reconciliation">Both parties&#39; figures reconciled.</td></tr>
-                <tr><th scope="row">Products and rebate terms</th><td data-label="Before the reconciliation">Some sales lines in the accounting ledger were assigned to the wrong terms.</td><td data-label="After the reconciliation">I corrected the mappings using contracts, delivery records and invoices.</td></tr>
-                <tr><th scope="row">Next joint business plan</th><td data-label="Before the reconciliation">The incorrect mappings affected the reported results for individual products.</td><td data-label="After the reconciliation">I used the corrected figures to revise the plan before presenting it to the retailer.</td></tr>
-              </tbody>
-            </table>
-            <p class="story-proof"><a href="#demonstration">Try the file comparison on this page</a></p>
-          </div>
-        </article>
-        <article id="listing" class="feature listing" aria-labelledby="listing-title">
-          <div class="case-top"><p class="label">SKU × account performance</p><h3 id="listing-title">Nine listing candidates survived the customer-history check</h3><p>One account review used sales at peer accounts to identify items for listing validation. A separate production review added a channel coverage tab and decision menu after I approved the account classifications and exclusions.</p></div>
-          <div class="case-investigation">
-            <div><h4>Question I refined</h4><p>Which items sell at comparable accounts, have we already sold any of them to this customer, and what must Commercial verify before proposing a listing?</p><p class="practice-note"><strong>Playbook practice.</strong> Metric × dimension × time × comparator. Compare sell-in by SKU and account using a defined lookback and peer group.</p></div>
-            <div><h4>Engineering and analysis</h4><p><strong>Engineering.</strong> DuckDB queries provided the SKU × account figures and prior purchase history. Python and Excel turned approved channel definitions into a reusable coverage review.</p><p><strong>Analytics.</strong> Separate products to reactivate from new candidates. Ask Commercial to verify current listing, availability and retailer format before interpreting a gap.</p></div>
-          </div>
-          <table class="evidence-table scope-comparison">
-            <caption>Verified counts from one anonymized account review</caption>
-            <thead><tr><th scope="col">Review stage</th><th scope="col" class="number">Items</th><th scope="col">Business use</th></tr></thead>
-            <tbody><tr><th scope="row">Strong peer-sales candidates</th><td class="number" data-label="Items">24</td><td data-label="Business use">Screen using comparable accounts</td></tr><tr><th scope="row">Prior purchase found</th><td class="number" data-label="Items">15</td><td data-label="Business use">Review separately for reactivation</td></tr><tr><th scope="row">New candidates</th><td class="number" data-label="Items">9</td><td data-label="Business use">Shortlist for listing discussion</td></tr></tbody>
-          </table>
-          <div class="evidence"><strong>Decision status</strong><p>The review created a shortlist. Listing acceptance, subsequent sales and margin impact remain unverified.</p></div>
-        </article>
-        <div class="case-grid">
-          <article id="release" class="case">
-            <p class="label">Sales ledger and data quality</p><h3>Verified the released warehouse against its manifest</h3>
-            <p class="case-question"><strong>Question</strong> Can Accounting explain every change from the last approved report before we release this file?</p>
-            <p><strong>Tools in use</strong> Python parses inputs and builds the release manifest. DuckDB and SQL test source and report totals. Pytest exercises failure paths. Git records the code revision.</p>
-            <p><strong>Analytics and decision</strong> Inspect changed period totals before interpreting commercial performance. Keep using the last approved dataset when a required check fails.</p>
-            <p class="practice-note"><strong>Blueprint practice.</strong> Use an operational contract and turn each failure mode into a fixture with an expected result.</p>
-            <div class="audit-proof"><p class="label">Verified read-only audit</p><dl><dt>Published file vs. manifest</dt><dd>Checksum match</dd><dt>Recorded quality and volume gates</dt><dd>Both passed</dd><dt>Warehouse controls by source and month</dt><dd>24 groups balanced after recorded exclusions</dd></dl></div>
-            <a class="case-link" href="#demonstration">Run the release failure demo</a>
-          </article>
-          <article id="receipt-case" class="case">
-            <p class="label">Order and receipt reconciliation</p><h3>Produced a worklist for receipt discrepancies</h3>
-            <p class="case-question"><strong>Question</strong> Is the difference a real quantity variance, a missing reference, or an item code we have not mapped?</p>
-            <p><strong>Tools in use</strong> Python reads receipt exports, DuckDB queries the ledger, and Excel carries the worklist to reviewers.</p>
-            <p><strong>Analytics and decision</strong> Compare quantities only where order and item match. Route missing keys to the team that can supply the evidence.</p>
-            <p class="practice-note"><strong>Blueprint practice.</strong> Model order, receipt and ledger events at their own grain. Investigate the exception path.</p>
-            <details class="case-exhibit"><summary>Inspect a recreated exception worklist</summary><p class="label exhibit-label">Synthetic rows</p><table class="evidence-table"><thead><tr><th scope="col">Line</th><th scope="col">Check</th><th scope="col">Action</th></tr></thead><tbody><tr><th scope="row">R01</th><td data-label="Check">10 ordered, 8 received</td><td data-label="Action">Logistics verifies delivery</td></tr><tr><th scope="row">R02</th><td data-label="Check">Item has no approved map</td><td data-label="Action">Commercial validates item</td></tr><tr><th scope="row">R03</th><td data-label="Check">Order reference missing</td><td data-label="Action">Order desk supplies evidence</td></tr></tbody></table></details>
-            <p class="proof"><strong>Verified work</strong> The reconciliation workbook and staging parser exist. Recurring receipt publication is pending.</p>
-          </article>
-          <article id="promotion-case" class="case">
-            <p class="label">Promotion evaluation</p><h3>Built a one-page promotion decision prototype</h3>
-            <p class="case-question"><strong>Question</strong> What would a comparable day look like without this promotion, and do we have enough of those days?</p>
-            <p><strong>Tools in use</strong> Python prepares the analysis. Excel presents the comparison and what Trade and Accounting still need to confirm.</p>
-            <p><strong>Analytics and decision</strong> Use eligible days with the same weekday. Mark missing comparisons and settle claims before judging financial return.</p>
-            <p class="practice-note"><strong>Playbook practice.</strong> Test the comparator and distinguish observed differences, estimated contributions and unresolved causes.</p>
-            <details class="case-exhibit"><summary>Inspect a recreated comparison</summary><p class="label exhibit-label">Synthetic example</p><table class="evidence-table"><thead><tr><th scope="col">Day</th><th scope="col">Units</th><th scope="col">Use</th></tr></thead><tbody><tr><th scope="row">Monday A</th><td data-label="Units">12</td><td data-label="Use">Eligible</td></tr><tr><th scope="row">Monday B</th><td data-label="Units">16</td><td data-label="Use">Eligible</td></tr><tr><th scope="row">Monday C</th><td data-label="Units">18</td><td data-label="Use">Excluded, another promotion</td></tr><tr><th scope="row">Observed Monday</th><td data-label="Units">20</td><td data-label="Use">Compared with baseline of 14</td></tr></tbody></table><p>The six-unit difference describes the comparison. Confirm costs and claims before estimating return.</p></details>
-            <p class="proof"><strong>Verified work</strong> A one-page prototype and the agreed comparison rule exist. The revised baseline still needs live-data validation.</p>
-          </article>
-          <article class="case">
-            <p class="label">Pricing and demand planning</p><h3>Sent a generated quote and tested demand forecasts</h3>
-            <p class="case-question"><strong>Questions</strong> Which quotes match the proposed unit and volume? What would a planner have known on the forecast date?</p>
-            <p><strong>Tools in use</strong> Python and openpyxl read structured JSON into an Excel quotation template. Python backtests compare a simple forecast with an experimental model at the same cutoff and on the same items.</p>
-            <p><strong>Analytics and decision</strong> Qualify the price comparison by unit and volume. For the forecast, choose eligible items using only history available at the cutoff.</p>
-            <p class="practice-note"><strong>Playbook practice.</strong> Record assumptions that could change a quote. Use a historical cutoff and benchmark that match the planning question.</p>
-            <details class="case-exhibit"><summary>Inspect the quote handoff</summary><p class="label exhibit-label">Recreated form fields</p><table class="evidence-table"><thead><tr><th scope="col">Input</th><th scope="col">Customer-facing result</th></tr></thead><tbody><tr><th scope="row">Item and unit</th><td data-label="Customer-facing result">Product A, case</td></tr><tr><th scope="row">Expected volume</th><td data-label="Customer-facing result">Volume band and delivery terms reviewed together</td></tr><tr><th scope="row">Price and tax basis</th><td data-label="Customer-facing result">The approved price is stated with the VAT basis</td></tr></tbody></table><p>The commercial reviewer approves the generated quote before sending.</p></details>
-            <details class="case-exhibit"><summary>Inspect the forecast cutoff check</summary><p class="label exhibit-label">Synthetic example</p><p>At a June cutoff, an item has recent sales. A later discontinuation becomes known in August. Include the item in the June test and apply the discontinuation rule only after it becomes known. Use the same cutoff for the baseline and experimental model.</p></details>
-            <p class="proof"><strong>Verified work</strong> A quote produced by the workflow was sent. Forecast backtests exist. Quote acceptance, production forecasting and commercial impact remain unverified.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="demonstration" class="wrap demo-section" aria-labelledby="demo-title">
-      <div class="section-heading"><p class="label">Browser-based file reconciliation</p><h2 id="demo-title">Which sales row is missing?</h2><p>Run the worked example or select two CSV files to compare periods, rows and sales totals. This test deliberately omits one product row from an anonymized ledger extract.</p></div>
-      <div class="release-sample-proof">
-        <p class="label">Sales ledger totals and a simulated omission</p>
-        <p>The baseline aggregates sales by weight from August through November 2026. Each product combines sales across at least nine customer groups. The files show the November close and use example row IDs.</p>
-        <div class="release-proof-table" role="region" aria-label="Quantity and sales before VAT in the two files" tabindex="0">
-          <table class="evidence-table">
-            <caption>Quantity and sales before VAT in the two files</caption>
-            <thead><tr><th scope="col">Product</th><th class="number" scope="col">Baseline (kg)</th><th class="number" scope="col">Test (kg)</th><th class="number" scope="col">Baseline (USD)</th><th class="number" scope="col">Test (USD)</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Beef marrow bones</th><td class="number" data-label="Baseline (kg)">6,114.39</td><td class="number" data-label="Test (kg)">6,114.39</td><td class="number" data-label="Baseline (USD)">13,932.51</td><td class="number" data-label="Test (USD)">13,932.51</td></tr>
-              <tr><th scope="row">Beef rib bones</th><td class="number" data-label="Baseline (kg)">6,145.50</td><td class="number" data-label="Test (kg)">—</td><td class="number" data-label="Baseline (USD)">10,041.43</td><td class="number" data-label="Test (USD)">—</td></tr>
-              <tr><th scope="row">Beef leg meat</th><td class="number" data-label="Baseline (kg)">5,498.10</td><td class="number" data-label="Test (kg)">5,498.10</td><td class="number" data-label="Baseline (USD)">49,635.77</td><td class="number" data-label="Test (USD)">49,635.77</td></tr>
-            </tbody>
-            <tfoot><tr><th scope="row">Total</th><td class="number" data-label="Baseline (kg)">17,757.99</td><td class="number" data-label="Test (kg)">11,612.49</td><td class="number" data-label="Baseline (USD)">73,609.71</td><td class="number" data-label="Test (USD)">63,568.28</td></tr></tfoot>
-          </table>
-        </div>
-        <p><strong>What the check finds.</strong> The test file deliberately omits the beef rib bones row. The tool flags the missing row for review before publication.</p>
-        <p class="fx-note">USD values use the U.S. Department of the Treasury reference rate of VND 25,959 per USD on September 30, 2026. Each row was rounded separately. <a href="https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/">View the exchange-rate source</a>.</p>
-      </div>
-      <form id="release-tool" class="release-tool demo-panel web-only" novalidate>
-        <p id="release-file-guide">Run the sample or choose two CSV files in the same currency. The tool matches rows by period and row ID.</p>
+        <header class="section-head">
+          <p class="label">Warehouse publication and reconciliation</p>
+          <h2 id="demo-title">Keep approved sales figures traceable between releases</h2>
+          <p>I built the workflow around raw accounting exports, staged documents and reviewed master data, then published reconciled DuckDB tables. The publication process checks for missing periods and falling control totals before replacing the approved database. Each run records the sources and outcome.</p>
+        </header>
+        <ol class="pipeline-steps" aria-label="How source records become decision data">
+          <li><strong>Keep source records</strong><span>Retain original ledger exports, orders, receipts and trade agreements.</span></li>
+          <li><strong>Parse and standardize</strong><span>Use Python to normalize CSV and Excel formats, units and document keys.</span></li>
+          <li><strong>Apply approved rules</strong><span>Use SQL in DuckDB to connect sales lines, products, accounts and effective trade terms.</span></li>
+          <li><strong>Reconcile and release</strong><span>Compare the candidate with the approved database, record the checks and promote only when they pass.</span></li>
+        </ol>
+        <section class="release-sample-proof" aria-labelledby="snapshot-title">
+  <h3 id="snapshot-title">An actual check across two warehouse snapshots</h3>
+  <p>These aggregates compare the archived pre-publication database and the published database. They cover August–November 2026 for three products. Each product combines at least nine customer groups. The demo labels the closing period 2026-11 and uses anonymized row identifiers.</p>
+  <table class="evidence-table"><caption>Quantity and revenue before VAT</caption><thead><tr><th scope="col">Product</th><th scope="col" class="number">Before (kg)</th><th scope="col" class="number">After (kg)</th><th scope="col" class="number">Before (USD)</th><th scope="col" class="number">After (USD)</th></tr></thead>
+    <tbody><tr><th scope="row">Beef marrow bones</th><td class="number" data-label="Before (kg)">6,126.51</td><td class="number" data-label="After (kg)">6,126.51</td><td class="number" data-label="Before (USD)">13,964.28</td><td class="number" data-label="After (USD)">13,964.28</td></tr><tr><th scope="row">Beef rib bones</th><td class="number" data-label="Before (kg)">7,964.50</td><td class="number" data-label="After (kg)">7,964.50</td><td class="number" data-label="Before (USD)">12,082.30</td><td class="number" data-label="After (USD)">12,082.30</td></tr><tr><th scope="row">Beef leg meat</th><td class="number" data-label="Before (kg)">5,503.56</td><td class="number" data-label="After (kg)">5,503.56</td><td class="number" data-label="Before (USD)">49,687.41</td><td class="number" data-label="After (USD)">49,687.41</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td class="number" data-label="Before (kg)">19,594.57</td><td class="number" data-label="After (kg)">19,594.57</td><td class="number" data-label="Before (USD)">75,733.99</td><td class="number" data-label="After (USD)">75,733.99</td></tr></tfoot></table>
+  <p><strong>What the comparison verified.</strong> The product quantities and revenue in this scope agreed across both snapshots. The online and standalone HTML editions also let the reader compare two CSV files.</p>
+  <p class="fx-note">USD amounts use the September 30, 2026 U.S. Treasury reference rate of VND 25,959 per USD. Amounts are rounded by product. <a href="https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/">Exchange-rate source</a>.</p>
+</section>
+        <form id="release-tool" class="release-tool demo-panel web-only" novalidate>
+        <p id="release-file-guide">Open the actual reconciliation or choose two CSV files in the same currency. The tool matches rows by period and row ID.</p>
         <p>The comparison runs in your browser. Your files stay on your device.</p>
         <details><summary>See the CSV layout</summary><p>Use UTF-8 CSV with commas or semicolons. Set period to YYYY-MM and use the same unique row ID within each period across both files. Item and quantity are optional. Use up to two decimal places for USD, whole numbers for VND, and up to three decimal places for quantities. Use a decimal point and omit thousands separators.</p><pre><code>period,line_id,amount,item,quantity
-2026-11,P01,13932.51,Beef marrow bones,6114.390</code></pre></details>
+2026-11,P01,13964.28,Beef marrow bones,6126.510</code></pre></details>
         <div class="release-files">
-          <div><label for="release-approved">Approved CSV</label><input id="release-approved" type="file" accept=".csv,text/csv" aria-describedby="release-file-guide"></div>
-          <div><label for="release-candidate">CSV to review</label><input id="release-candidate" type="file" accept=".csv,text/csv" aria-describedby="release-file-guide"></div>
+          <div><label for="release-approved">Previous CSV</label><input id="release-approved" type="file" accept=".csv,text/csv" aria-describedby="release-file-guide"></div>
+          <div><label for="release-candidate">New CSV</label><input id="release-candidate" type="file" accept=".csv,text/csv" aria-describedby="release-file-guide"></div>
         </div>
         <div><label for="release-currency">Currency in both files</label> <select id="release-currency"><option value="USD">USD</option><option value="VND">VND</option></select></div>
         <div class="release-actions">
           <button type="submit" id="release-compare">Compare files</button>
-          <button type="button" id="release-sample">Try the sample</button>
+          <button type="button" id="release-sample">Run the actual comparison</button>
         </div>
-        <p id="release-feedback" class="release-feedback" role="status" aria-live="polite" aria-atomic="true">Try the sample or choose two files to compare.</p>
+        <p id="release-feedback" class="release-feedback" role="status" aria-live="polite" aria-atomic="true">Open the actual comparison or choose two files.</p>
         <div id="release-results" class="release-results" hidden>
           <table class="evidence-table">
             <caption>Comparison by period</caption>
-            <thead><tr><th scope="col">Period</th><th scope="col" class="number">Approved rows</th><th scope="col" class="number">Rows to review</th><th scope="col" class="number">Approved amount</th><th scope="col" class="number">Amount to review</th><th scope="col" class="number">Rows with differences</th><th scope="col">Result</th></tr></thead>
+            <thead><tr><th scope="col">Period</th><th scope="col" class="number">Previous rows</th><th scope="col" class="number">New rows</th><th scope="col" class="number">Previous amount</th><th scope="col" class="number">New amount</th><th scope="col" class="number">Rows with differences</th><th scope="col">Result</th></tr></thead>
             <tbody id="release-results-body"></tbody>
           </table>
         </div>
@@ -293,21 +312,19 @@
           <p id="release-line-note" role="status" aria-live="polite"></p>
           <table class="evidence-table">
             <caption>Comparison by row</caption>
-            <thead><tr><th scope="col">Period and row ID</th><th scope="col">Product</th><th scope="col" class="number">Approved quantity</th><th scope="col" class="number">Quantity to review</th><th scope="col" class="number">Approved amount</th><th scope="col" class="number">Amount to review</th><th scope="col">Result</th></tr></thead>
+            <thead><tr><th scope="col">Period and row ID</th><th scope="col">Product</th><th scope="col" class="number">Previous quantity</th><th scope="col" class="number">New quantity</th><th scope="col" class="number">Previous amount</th><th scope="col" class="number">New amount</th><th scope="col">Result</th></tr></thead>
             <tbody id="release-lines-body"></tbody>
           </table>
         </div>
         <noscript><p>Enable JavaScript to compare files in your browser.</p></noscript>
       </form>
-    </section>
-
-    <section id="practice" class="practice" aria-labelledby="practice-title">
-      <div class="wrap practice-inner">
-        <div><p class="label">Working practice</p><h2 id="practice-title">How I make a question testable</h2><p>From my Strategic Analytics Engineering Playbook and Portable Analytics System Blueprint.</p></div>
-        <div><ol class="question-list method-list"><li><strong>Frame the choice.</strong> Analytics identifies the decision owner and alternatives. Engineering checks which records can prove each option.</li><li><strong>Define the comparison.</strong> Analytics specifies metric, dimension, time and comparator. Engineering fixes the row grain, keys, units and relevant dates.</li><li><strong>Investigate what could reverse the decision.</strong> Analytics checks explanations such as customer mix or stock coverage. Engineering reconciles totals and tests missing, duplicate and unresolved cases.</li><li><strong>Use and review the answer.</strong> Analytics states the action, evidence and follow-up measure. Engineering keeps a repeatable query, a known input version and a fixture for the failure that matters.</li></ol><p class="provenance">I defined commercial rules, reviewed exceptions and owned the recommendations. I used Claude and Codex to help implement and test parts of the workflow.</p></div>
       </div>
     </section>
   </main>
-  <footer class="wrap site-footer"><p>Quý <span>Commercial Data &amp; Revenue Operations</span></p><a href="#main">Back to top</a></footer>
+
+  <footer class="wrap site-footer">
+    <p>Quý <span>Commercial Data &amp; Revenue Operations</span></p>
+    <span>Commercial and operating review as of December 5, 2026</span>
+  </footer>
 </body>
 </html>

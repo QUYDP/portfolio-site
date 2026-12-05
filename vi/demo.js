@@ -1,8 +1,8 @@
 const text = {
-  empty: "Mở bộ số có sẵn hoặc chọn hai tệp để kiểm tra.",
-  missingFiles: "Chọn cả tệp đã duyệt và tệp cần kiểm tra.",
+  empty: "Mở bản đối chiếu thực tế hoặc chọn hai tệp.",
+  missingFiles: "Chọn cả CSV bản trước và CSV bản mới.",
   loading: "Đang đọc và đối chiếu hai tệp.",
-  sample: "Đang xem tệp gốc tổng hợp từ sổ và tệp kiểm thử đã bỏ một dòng. Đơn vị tiền là USD.",
+  sample: "Đang đối chiếu số tổng hợp thật của ba mặt hàng giữa hai bản kho. Đơn vị tiền là USD.",
   tooLarge: "Tệp vượt giới hạn 5 MiB.",
   encoding: "Tệp cần được lưu dưới dạng CSV mã hóa UTF-8.",
   unreadable: "Không đọc được tệp. Hãy kiểm tra lại định dạng CSV.",
@@ -33,12 +33,12 @@ const lineStatuses = {
 };
 
 const sourceLabels = {
-  approved: "Tệp đã duyệt",
-  candidate: "Tệp cần kiểm tra"
+  approved: "CSV bản trước",
+  candidate: "CSV bản mới"
 };
 
-const approvedSample = "ky,ma_dong,so_tien,mat_hang,so_luong\n2026-11,P01,13932.51,Beef marrow bones,6114.390\n2026-11,P02,10041.43,Beef rib bones,6145.500\n2026-11,P03,49635.77,Beef leg meat,5498.100\n";
-const candidateSample = "ky,ma_dong,so_tien,mat_hang,so_luong\n2026-11,P01,13932.51,Beef marrow bones,6114.390\n2026-11,P03,49635.77,Beef leg meat,5498.100\n";
+const approvedSample = "ky,ma_dong,so_tien,mat_hang,so_luong\n2026-11,P01,13964.28,Beef marrow bones,6126.510\n2026-11,P02,12082.30,Beef rib bones,7964.500\n2026-11,P03,49687.41,Beef leg meat,5503.560\n";
+const candidateSample = "ky,ma_dong,so_tien,mat_hang,so_luong\n2026-11,P01,13964.28,Beef marrow bones,6126.510\n2026-11,P02,12082.30,Beef rib bones,7964.500\n2026-11,P03,49687.41,Beef leg meat,5503.560\n";
 const maxBytes = 5 * 1024 * 1024;
 const maxRows = 50000;
 const maxPeriodsShown = 120;
