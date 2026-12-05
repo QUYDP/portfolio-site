@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quý's commercial data and revenue operations portfolio. Case studies in sales data engineering, rebate negotiation, reconciliation, and trade promotion analysis.">
+  <title>Quý | Commercial Data & Revenue Operations</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="#main"><span class="monogram" aria-hidden="true">Q</span><span>Quý<span class="identity-field">Commercial data & RevOps</span></span></a>
+      <nav aria-label="Portfolio"><a href="#work">Case studies</a><a href="#demonstration">Demo</a><a href="#practice">Practice</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro wrap" aria-labelledby="headline">
+      <div class="intro-copy">
+        <p class="label">Commercial Data & RevOps Portfolio</p>
+        <h1 id="headline">Sales data for trade and listing decisions</h1>
+        <p class="lead">I used SKU × account reviews to prepare a narrower rebate counterproposal and shortlist products for listing discussions. A reconciled sales warehouse gives Commercial and Accounting a shared basis for those decisions.</p>
+        <div class="actions"><a class="button" href="#rebate-title">See the negotiation case</a><a class="secondary" href="#listing">See the listing review</a></div>
+      </div>
+      <div class="pipeline" aria-label="The path from source data to commercial action">
+        <p class="label">One workflow across four stages</p>
+        <ol>
+          <li><span class="node" aria-hidden="true"></span><div><strong>Capture</strong><span>Sales ledger, purchase orders, receipts and terms</span></div></li>
+          <li><span class="node" aria-hidden="true"></span><div><strong>Validate and publish</strong><span>Source checks, reconciled totals and a versioned release</span></div></li>
+          <li><span class="node" aria-hidden="true"></span><div><strong>Analyze</strong><span>Eligible sales, price variance and comparable periods</span></div></li>
+          <li><span class="node" aria-hidden="true"></span><div><strong>Advise</strong><span>A recommendation, an owner and the evidence needed</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="wrap outcome-strip" aria-label="Verified project results">
+      <a href="#rebate-title"><strong>2 scenario dashboards</strong><span>Supported the chosen rebate proposal scope</span></a>
+      <a href="#listing"><strong>9 listing candidates</strong><span>Shortlisted for validation in one account review</span></a>
+      <a href="#release"><strong>24 reconciled groups</strong><span>Source and month controls in the published warehouse</span></a>
+    </div>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="label">Selected work</p><h2 id="work-title">Case studies and evidence</h2><p>The cases come from work in food distribution. Verified observations describe the original work. The labeled exhibits use invented records to demonstrate the methods.</p></div>
+        <article class="feature" aria-labelledby="rebate-title">
+          <div class="case-top"><p class="label">Trade terms and negotiation</p><h3 id="rebate-title">Two scenarios supported a narrower rebate proposal</h3><p>I selected a product-family scope to take forward and prepared the negotiation pack. The decision was backed by reconciled eligible retail sales and a line-level review of disputed mappings.</p></div>
+          <div class="case-investigation">
+            <div><h4>Questions I asked</h4><ol class="question-list"><li>Which selling models and contract scopes are eligible?</li><li>Which products represent the same assortment across periods?</li><li>Which supplier-code mappings still need approval?</li><li>How would those exceptions change the proposed scope?</li></ol></div>
+            <div><h4>Engineering and analysis</h4><p><strong>Engineering.</strong> DuckDB and SQL reconciled the ledger and flagged conflicts at line level. Python and pandas reused the comparison logic, and Excel recorded mapping review decisions.</p><p><strong>Analytics.</strong> I compared eligible sales under each scope, accounting for interchangeable products and private-label substitutions. Matplotlib visualized both options for the decision brief.</p><p class="practice-note"><strong>Playbook practice.</strong> Define a metric contract and check whether unresolved mappings could reverse the recommendation.</p></div>
+          </div>
+          <div class="evidence"><strong>Verified work</strong><p>Executive brief, reconciliation workbook and two scenario dashboards exist. Retailer acceptance and realized savings remain unverified.</p></div>
+          <div id="rebate-proof" class="exhibit" aria-labelledby="rebate-evidence-title">
+            <p class="label">Recreated exhibit with synthetic data</p>
+            <h4 id="rebate-evidence-title">Trace each sales line to a scope decision</h4>
+            <p>Start with a reconciled ledger, classify every line, and only compare the scope supported by reviewed mappings.</p>
+            <table class="evidence-table rebate-lines">
+              <caption>Disposition of six fictional sales lines. Amounts are illustrative units.</caption>
+              <thead><tr><th scope="col">Line</th><th scope="col">Selling model</th><th scope="col" class="number">Amount</th><th scope="col">Status</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">TX-101</th><td>Direct retail</td><td class="number">1,200</td><td>Eligible</td></tr>
+                <tr><th scope="row">TX-102</th><td>Direct retail</td><td class="number">800</td><td>Eligible</td></tr>
+                <tr><th scope="row">TX-103</th><td>Food service</td><td class="number">400</td><td>Separate scope</td></tr>
+                <tr><th scope="row">TX-104</th><td>Consignment</td><td class="number">300</td><td>Excluded</td></tr>
+                <tr><th scope="row">TX-105</th><td>Direct retail</td><td class="number">500</td><td>Hold for conflicting approved terms</td></tr>
+                <tr><th scope="row">TX-106</th><td>Direct retail</td><td class="number">200</td><td>Hold for pending approval</td></tr>
+              </tbody>
+            </table>
+            <table class="evidence-table scope-comparison">
+              <caption>Scope comparison from the same synthetic ledger</caption>
+              <thead><tr><th scope="col">Proposal basis</th><th scope="col" class="number">Amount</th><th scope="col">Treatment</th></tr></thead>
+              <tbody><tr><th scope="row">Submitted direct retail</th><td class="number">2,700</td><td>Includes both unresolved lines</td></tr><tr><th scope="row">Evidence-supported base</th><td class="number">2,000</td><td>Enter comparison</td></tr><tr><th scope="row">Direct retail held for review</th><td class="number">700</td><td>Resolve before including</td></tr></tbody>
+            </table>
+            <p class="exhibit-links"><a href="evidence/portfolio-evidence.zip" download>Download runnable examples</a><a href="evidence/rebate.sql" download>Inspect rebate SQL</a><a href="evidence/release.sql" download>Inspect release SQL</a></p>
+          </div>
+        </article>
+        <article id="listing" class="feature listing" aria-labelledby="listing-title">
+          <div class="case-top"><p class="label">SKU × account performance</p><h3 id="listing-title">Nine listing candidates survived the customer-history check</h3><p>One account review used sales at peer accounts to identify items for listing validation. A separate production review added a channel coverage tab and decision menu after I approved the account classifications and exclusions.</p></div>
+          <div class="case-investigation">
+            <div><h4>Question I refined</h4><p>Which items sell at comparable accounts, have we already sold any of them to this customer, and what must Commercial verify before proposing a listing?</p><p class="practice-note"><strong>Playbook practice.</strong> Metric × dimension × time × comparator. Compare sell-in by SKU and account using a defined lookback and peer group.</p></div>
+            <div><h4>Engineering and analysis</h4><p><strong>Engineering.</strong> DuckDB queries provided the SKU × account figures and prior purchase history. Python and Excel turned approved channel definitions into a reusable coverage review.</p><p><strong>Analytics.</strong> Separate products to reactivate from new candidates. Ask Commercial to verify current listing, availability and retailer format before interpreting a gap.</p></div>
+          </div>
+          <table class="evidence-table scope-comparison">
+            <caption>Verified counts from one anonymized account review</caption>
+            <thead><tr><th scope="col">Review stage</th><th scope="col" class="number">Items</th><th scope="col">Business use</th></tr></thead>
+            <tbody><tr><th scope="row">Strong peer-sales candidates</th><td class="number">24</td><td>Screen using comparable accounts</td></tr><tr><th scope="row">Prior purchase found</th><td class="number">15</td><td>Review separately for reactivation</td></tr><tr><th scope="row">New candidates</th><td class="number">9</td><td>Shortlist for listing discussion</td></tr></tbody>
+          </table>
+          <div class="evidence"><strong>Decision status</strong><p>The review created a shortlist. Listing acceptance, subsequent sales and margin impact remain unverified.</p></div>
+        </article>
+        <div class="case-grid">
+          <article id="release" class="case">
+            <p class="label">Sales ledger and data quality</p><h3>Verified the released warehouse against its manifest</h3>
+            <p class="case-question"><strong>Question</strong> Can Accounting explain every change from the last approved report before we release this file?</p>
+            <p><strong>Tools in use</strong> Python parses inputs and builds the release manifest. DuckDB and SQL test source and report totals. Pytest exercises failure paths. Git records the code revision.</p>
+            <p><strong>Analytics and decision</strong> Inspect changed period totals before interpreting commercial performance. Keep using the last approved dataset when a required check fails.</p>
+            <p class="practice-note"><strong>Blueprint practice.</strong> Use an operational contract and turn each failure mode into a fixture with an expected result.</p>
+            <div class="audit-proof"><p class="label">Verified read-only audit</p><dl><dt>Published file vs. manifest</dt><dd>Checksum match</dd><dt>Recorded quality and volume gates</dt><dd>Both passed</dd><dt>Warehouse controls by source and month</dt><dd>24 groups balanced after recorded exclusions</dd></dl></div>
+            <a class="case-link" href="#demonstration">Run the release failure demo</a>
+          </article>
+          <article class="case">
+            <p class="label">Order and receipt reconciliation</p><h3>Produced a worklist for receipt discrepancies</h3>
+            <p class="case-question"><strong>Question</strong> Is the difference a real quantity variance, a missing reference, or an item code we have not mapped?</p>
+            <p><strong>Tools in use</strong> Python reads receipt exports, DuckDB queries the ledger, and Excel carries the worklist to reviewers.</p>
+            <p><strong>Analytics and decision</strong> Compare quantities only where order and item match. Route missing keys to the team that can supply the evidence.</p>
+            <p class="practice-note"><strong>Blueprint practice.</strong> Model order, receipt and ledger events at their own grain. Investigate the exception path.</p>
+            <details class="case-exhibit"><summary>Inspect a recreated exception worklist</summary><p class="label exhibit-label">Synthetic rows</p><table class="evidence-table"><thead><tr><th scope="col">Line</th><th scope="col">Check</th><th scope="col">Action</th></tr></thead><tbody><tr><th scope="row">R01</th><td>10 ordered, 8 received</td><td>Logistics verifies delivery</td></tr><tr><th scope="row">R02</th><td>Item has no approved map</td><td>Commercial validates item</td></tr><tr><th scope="row">R03</th><td>Order reference missing</td><td>Order desk supplies evidence</td></tr></tbody></table></details>
+            <p class="proof"><strong>Verified work</strong> The reconciliation workbook and staging parser exist. Recurring receipt publication is pending.</p>
+          </article>
+          <article class="case">
+            <p class="label">Promotion evaluation</p><h3>Built a one-page promotion decision prototype</h3>
+            <p class="case-question"><strong>Question</strong> What would a comparable day look like without this promotion, and do we have enough of those days?</p>
+            <p><strong>Tools in use</strong> Python prepares the analysis. Excel presents the comparison and what Trade and Accounting still need to confirm.</p>
+            <p><strong>Analytics and decision</strong> Use eligible days with the same weekday. Mark missing comparisons and settle claims before judging financial return.</p>
+            <p class="practice-note"><strong>Playbook practice.</strong> Test the comparator and distinguish observed differences, estimated contributions and unresolved causes.</p>
+            <details class="case-exhibit"><summary>Inspect a recreated comparison</summary><p class="label exhibit-label">Synthetic example</p><table class="evidence-table"><thead><tr><th scope="col">Day</th><th scope="col">Units</th><th scope="col">Use</th></tr></thead><tbody><tr><th scope="row">Monday A</th><td>12</td><td>Eligible</td></tr><tr><th scope="row">Monday B</th><td>16</td><td>Eligible</td></tr><tr><th scope="row">Monday C</th><td>18</td><td>Excluded, another promotion</td></tr><tr><th scope="row">Observed Monday</th><td>20</td><td>Compared with baseline of 14</td></tr></tbody></table><p>The six-unit difference describes the comparison. Confirm costs and claims before estimating return.</p></details>
+            <p class="proof"><strong>Verified work</strong> A one-page prototype and the agreed comparison rule exist. The revised baseline still needs live-data validation.</p>
+          </article>
+          <article class="case">
+            <p class="label">Pricing and demand planning</p><h3>Sent a generated quote and tested demand forecasts</h3>
+            <p class="case-question"><strong>Questions</strong> Which quotes match the proposed unit and volume? What would a planner have known on the forecast date?</p>
+            <p><strong>Tools in use</strong> Python and openpyxl read structured JSON into an Excel quotation template. Python backtests compare a simple forecast with an experimental model at the same cutoff and on the same items.</p>
+            <p><strong>Analytics and decision</strong> Qualify the price comparison by unit and volume. For the forecast, choose eligible items using only history available at the cutoff.</p>
+            <p class="practice-note"><strong>Playbook practice.</strong> Record assumptions that could change a quote. Use a historical cutoff and benchmark that match the planning question.</p>
+            <details class="case-exhibit"><summary>Inspect the quote handoff</summary><p class="label exhibit-label">Recreated form fields</p><table class="evidence-table"><thead><tr><th scope="col">Input</th><th scope="col">Customer-facing result</th></tr></thead><tbody><tr><th scope="row">Item and unit</th><td>Product A, case</td></tr><tr><th scope="row">Expected volume</th><td>Volume band and delivery terms reviewed together</td></tr><tr><th scope="row">Price and tax basis</th><td>The approved price is stated with the VAT basis</td></tr></tbody></table><p>The commercial reviewer approves the generated quote before sending.</p></details>
+            <details class="case-exhibit"><summary>Inspect the forecast cutoff check</summary><p class="label exhibit-label">Synthetic example</p><p>At a June cutoff, an item has recent sales. A later discontinuation becomes known in August. Include the item in the June test and apply the discontinuation rule only after it becomes known. Use the same cutoff for the baseline and experimental model.</p></details>
+            <p class="proof"><strong>Verified work</strong> A quote produced by the workflow was sent. Forecast backtests exist. Quote acceptance, production forecasting and commercial impact remain unverified.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demonstration" class="wrap demo-section" aria-labelledby="demo-title">
+      <div class="section-heading"><p class="label">Interactive example using synthetic data</p><h2 id="demo-title">Can this refresh be published?</h2><p>Change the candidate sales ledger. Compare a release gate that checks counts and periods with one that also reconciles amounts.</p></div>
+      <div class="demo-panel">
+        <div class="scenario" role="group" aria-label="Candidate scenario">
+          <button type="button" data-scenario="same" aria-pressed="true">Same file replayed</button>
+          <button type="button" data-scenario="amount" aria-pressed="false">Amount changed</button>
+          <button type="button" data-scenario="period" aria-pressed="false">Period missing</button>
+        </div>
+        <table>
+          <thead><tr><th scope="col">Control</th><th scope="col">Approved</th><th scope="col">Candidate</th></tr></thead>
+          <tbody><tr><th scope="row">Periods</th><td>2</td><td id="periods">2</td></tr><tr><th scope="row">Sales lines</th><td>12</td><td id="rows">12</td></tr><tr><th scope="row">Total (illustrative units)</th><td>2,400</td><td id="amount">2,400</td></tr></tbody>
+        </table>
+        <div class="decision-grid" aria-live="polite" aria-atomic="true">
+          <div><p class="label">Count and period gate</p><strong id="basic">Pass</strong></div>
+          <div><p class="label">Gate with reconciliation</p><strong id="strict">Pass</strong></div>
+          <p id="decision">The replay produces identical totals. The team can verify that a replay leaves the approved dataset unchanged.</p>
+        </div>
+        <noscript><p>With JavaScript off, the table shows the unchanged replay. If amounts change without approval, reconciliation should hold the candidate.</p></noscript>
+      </div>
+    </section>
+
+    <section id="practice" class="practice" aria-labelledby="practice-title">
+      <div class="wrap practice-inner">
+        <div><p class="label">Working practice</p><h2 id="practice-title">How I make a question testable</h2><p>From my Strategic Analytics Engineering Playbook and Portable Analytics System Blueprint.</p></div>
+        <div><ol class="question-list method-list"><li><strong>Frame the choice.</strong> Analytics identifies the decision owner and alternatives. Engineering checks which records can prove each option.</li><li><strong>Define the comparison.</strong> Analytics specifies metric, dimension, time and comparator. Engineering fixes the row grain, keys, units and relevant dates.</li><li><strong>Investigate what could reverse the decision.</strong> Analytics checks explanations such as customer mix or stock coverage. Engineering reconciles totals and tests missing, duplicate and unresolved cases.</li><li><strong>Use and review the answer.</strong> Analytics states the action, evidence and follow-up measure. Engineering keeps a repeatable query, a known input version and a fixture for the failure that matters.</li></ol><p class="provenance">I defined commercial rules, reviewed exceptions and owned the recommendations. I used Claude and Codex to help implement and test parts of the workflow.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-footer"><p>Quý <span>Commercial Data & Revenue Operations</span></p><a href="#main">Back to top</a></footer>
+</body>
+</html>
