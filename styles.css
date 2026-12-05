@@ -54,6 +54,15 @@ p { margin: 0.55rem 0 0; }
 .outcome-strip strong, .outcome-strip span { display: block; }
 .outcome-strip strong { font-size: 1.2rem; }
 .outcome-strip span { color: #404040; }
+.annual-cycle { padding-block: 3.4rem; border-top: 1px solid var(--border); background: #fff; }
+.cycle-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.cycle-step { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--border); border-radius: 0.65rem; padding: clamp(1rem, 2.6vw, 1.5rem); }
+.cycle-step h3 { margin-bottom: 0.55rem; }
+.cycle-step strong { color: var(--navy); }
+.cycle-step .cycle-proof { margin-top: auto; padding-top: 0.85rem; }
+.scorecard { margin-top: 1.5rem; padding: 1.35rem; border: 1px solid var(--border); border-radius: 0.65rem; background: var(--soft); }
+.scorecard table { margin-top: 0.8rem; }
+.print-only { display: none; }
 .work, .practice { background: var(--soft); border-block: 1px solid var(--border); }
 .work, .practice, .demo-section { padding-block: 3.8rem; }
 .section-heading { margin-bottom: 1.7rem; }
@@ -128,8 +137,10 @@ dd { margin: 0; }
   .wrap { width: calc(100% - 2rem); }
   .header-inner { flex-direction: column; align-items: flex-start; padding-block: 0.8rem; gap: 0.65rem; }
   nav { gap: 1rem; font-size: 0.94rem; }
-  .work, .practice, .demo-section { padding-block: 2.6rem; }
-  .case-investigation, .case-grid { grid-template-columns: 1fr; }
+  .work, .practice, .demo-section, .annual-cycle { padding-block: 2.6rem; }
+  .case-investigation, .case-grid, .cycle-grid { grid-template-columns: 1fr; }
+  .scorecard { padding: 0.8rem; }
+  .scorecard th, .scorecard td { overflow-wrap: anywhere; }
   .outcome-strip { grid-template-columns: 1fr; gap: 0.65rem; padding-bottom: 2rem; }
   .case h3 { min-height: 0; }
   .site-footer span { display: block; margin-left: 0; }

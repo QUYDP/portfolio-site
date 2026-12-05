@@ -1,0 +1,176 @@
+@page {
+  size: A4;
+  margin: 10mm 12mm 11mm;
+
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    color: #404040;
+    font: 9pt Arial, Helvetica, sans-serif;
+  }
+}
+
+@media print {
+  :root {
+    background: white;
+    font: 11pt/1.2 Arial, Helvetica, sans-serif;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  html { scroll-behavior: auto; }
+  body { margin: 0; font: 11pt/1.2 Arial, Helvetica, sans-serif; }
+  .wrap { width: 100%; margin-inline: 0; }
+  .skip, .site-header nav, .actions, .exhibit-links, .case-link,
+  .scenario, .web-only, .site-footer > a { display: none !important; }
+  .print-only { display: block !important; }
+  a[href^="#"] { color: inherit; text-decoration: none; }
+
+  p { margin: 3pt 0 0; orphans: 2; widows: 2; }
+  h1, h2, h3, h4, summary { break-after: avoid-page; }
+  h1 {
+    max-width: none;
+    font-size: 23pt;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+  }
+  h2 { font-size: 17pt; line-height: 1.13; letter-spacing: -0.025em; }
+  h3, .case-top h3 { font-size: 14pt; line-height: 1.14; letter-spacing: -0.012em; }
+  h4, .exhibit h4 { font-size: 11pt; line-height: 1.2; margin: 6pt 0 0; }
+  .label { font-size: 8.5pt; line-height: 1.15; margin: 0 0 4pt; }
+
+  .site-header { border-bottom: 1px solid var(--border); }
+  .header-inner {
+    min-height: auto;
+    padding: 0 0 6pt;
+    display: block;
+  }
+  .identity { gap: 6pt; font-size: 11pt; }
+  .identity-field { font-size: 9pt; margin-top: 1pt; }
+  .monogram { width: 23pt; border-radius: 4pt; }
+  .intro {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 0.84fr);
+    align-items: start;
+    gap: 12pt;
+    padding: 12pt 0 10pt;
+    break-inside: avoid-page;
+  }
+  .lead { max-width: none; margin-top: 6pt; font-size: 11pt; }
+  .pipeline { padding: 8pt; border-radius: 6pt; }
+  .pipeline ol { margin: 5pt 0 0; }
+  .pipeline li {
+    grid-template-columns: 7pt minmax(0, 1fr);
+    gap: 4pt;
+    padding-bottom: 5pt;
+    font-size: 10pt;
+  }
+  .pipeline li:not(:last-child)::before { left: 2pt; top: 6pt; bottom: -4pt; }
+  .node { width: 4pt; height: 4pt; margin-top: 4pt; }
+  .outcome-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9pt;
+    padding-bottom: 10pt;
+    break-inside: avoid-page;
+  }
+  .outcome-strip a { padding: 4pt 1pt 0 0; }
+  .outcome-strip strong { font-size: 11pt; }
+  .outcome-strip span { font-size: 10pt; }
+
+  .annual-cycle, .work, .practice, .demo-section {
+    padding: 9pt 0 0;
+    background: white;
+    border: 0;
+  }
+  .section-heading {
+    margin: 0 0 7pt;
+    break-inside: avoid-page;
+    break-after: avoid-page;
+  }
+  .section-heading > p:last-child, .case-top > p:last-child { max-width: none; }
+  .cycle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6pt;
+  }
+  .cycle-step {
+    min-width: 0;
+    padding: 6pt 7pt;
+    border: 1px solid var(--border);
+    border-radius: 4pt;
+    break-inside: avoid-page;
+  }
+  .cycle-step h3 { font-size: 12pt; }
+  .cycle-step .label { margin-bottom: 3pt; }
+  .cycle-step p { margin-top: 3pt; }
+  .cycle-step ul, .cycle-step ol { margin: 3pt 0 0; padding-left: 12pt; }
+  .scorecard { padding: 7pt; margin-top: 8pt; break-inside: avoid-page; }
+  .scorecard table { margin-top: 5pt; }
+
+  #work { padding-top: 10pt; }
+  .feature, .case, .demo-panel {
+    padding: 8pt 9pt;
+    border-radius: 6pt;
+    break-inside: avoid-page;
+  }
+  .feature { border-top-width: 3pt; }
+  #work .feature:first-of-type { break-inside: auto; }
+  .listing, .case-grid { margin-top: 9pt; }
+  .case-investigation {
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    gap: 12pt;
+    margin-top: 4pt;
+  }
+  .question-list { margin-top: 3pt; padding-left: 12pt; }
+  .question-list li + li { margin-top: 2pt; }
+  .case-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8pt;
+    align-items: start;
+  }
+  .case { display: block; margin: 0; }
+  .case h3 { min-height: 0; }
+  .case-question {
+    margin-top: 6pt;
+    padding-left: 6pt;
+    border-left-width: 2pt;
+  }
+  .case-question strong { display: inline; }
+  .practice-note { margin-top: 4pt; }
+  .case .proof { margin-top: 5pt; padding-top: 0; }
+  .proof strong { display: inline; border: 0; padding-top: 0; }
+  .evidence { margin-top: 6pt; padding: 5pt 7pt; border-radius: 4pt; }
+
+  .exhibit { margin-top: 7pt; padding-top: 6pt; break-inside: avoid-page; }
+  .exhibit h4 { margin-top: 0; }
+  .evidence-table, .demo-section table { font-size: 10pt; }
+  table { width: 100%; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid-page; }
+  th, td { padding: 3pt 5pt; line-height: 1.16; vertical-align: top; }
+  .rebate-lines th, .rebate-lines td { padding-inline: 5pt; }
+  .evidence-table caption { padding: 5pt 0 3pt; break-after: avoid-page; }
+
+  .case-exhibit, .audit-proof {
+    margin-top: 5pt;
+    padding: 5pt 7pt;
+    border-radius: 4pt;
+    break-inside: avoid-page;
+  }
+  .case-exhibit::details-content { content-visibility: visible !important; }
+  .case-exhibit summary { list-style: none; }
+  .case-exhibit summary::-webkit-details-marker { display: none; }
+  .case-exhibit .exhibit-label { margin-top: 4pt; }
+  .audit-proof dd { margin-bottom: 3pt; }
+
+  .demo-section { break-inside: avoid-page; }
+  .demo-panel { padding: 7pt; }
+  .decision-grid { gap: 6pt; margin-top: 6pt; }
+  .decision-grid > div { padding: 5pt; border-radius: 4pt; }
+  .decision-grid strong { font-size: 11pt; }
+  .practice { margin-top: 8pt; break-inside: avoid-page; }
+  .practice-inner { grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: 12pt; }
+  .method-list { margin-top: 0; }
+  .provenance { margin-top: 5pt; padding-top: 5pt; }
+  .site-footer { border-top: 1px solid var(--border); padding: 5pt 0 0; margin-top: 8pt; font-size: 9pt; }
+  .site-footer span { display: inline; }
+}
